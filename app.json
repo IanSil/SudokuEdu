@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "SudokuEdu",
+    "slug": "sudokuedu",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2563eb"
+      },
+      "package": "com.ianmiranda.sudokuedu"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ianmiranda.sudokuedu"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "SudokuEdu",
+      "shortName": "SudokuEdu"
+    }
+  }
+}
