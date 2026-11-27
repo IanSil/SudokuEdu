@@ -6,6 +6,11 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2563eb"
+    },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
@@ -20,7 +25,11 @@
     "web": {
       "favicon": "./assets/favicon.png",
       "name": "SudokuEdu",
-      "shortName": "SudokuEdu"
+      "shortName": "SudokuEdu",
+      "output": "single"
+    },
+    "experiments": {
+      "baseUrl": "/SudokuEdu"
     }
   }
 }
